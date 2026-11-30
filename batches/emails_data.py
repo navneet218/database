@@ -555,6 +555,15 @@ EMAILS = {
         'Hi Gaurav,\n\nCongrats on the new funding for Vegapay.\n\nBank product teams pick infrastructure partners they trust. With your years at Mastercard, Amex and Zeta, a steady voice on credit on UPI would reach them before the sales team does.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
     'Yash Sultania': ("XEBO.ai's Series A",
         'Hi Yash,\n\nCongrats on the $10.5M Series A with Emirates Growth Fund.\n\nRaising a first institutional round after years of building is a story CX leaders would want to hear. Sharing what XEBO.ai learns from customer feedback would keep them following.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
+    # ---------------- Batch 23 (30 Nov 2026) ----------------
+    'Poem Kabra': ("Zavya's pre-Series A",
+        'Hi Poem,\n\nCongrats on the Rs 22.6 Cr pre-Series A with Daksham and Orios.\n\nInvestors, retail partners and future hires will look at the founder behind Zavya. Your move from consulting to building a jewellery brand is a story worth telling there.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nOpen to a quick call?'),
+    'Prithwish Kundu': ("Green Aero's Series A",
+        'Hi Prithwish,\n\nCongrats on the $14M Series A led by Crane Ventures.\n\nDefence partners and engineers will be following Green Aero now. Regular posts on what it takes to build jet engines in India would keep them close as the programme grows.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
+    'Nitin Gupta': ("Finnable's Series C",
+        'Hi Nitin,\n\nCongrats on the Rs 405 Cr Series C led by Bharat Value Fund.\n\nSalaried borrowers pick lenders they trust. A founder with a banking background explaining credit plainly on LinkedIn would build that trust before they apply.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
+    'Josh Payne': ("Coframe's Series A",
+        'Hi Josh,\n\nCongrats on the $25M Series A with Khosla and Hanabi.\n\nGrowth teams buy tools from people who share real results. Posting what Coframe learns from its experiments would put you in front of them every week.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
 }
 
 

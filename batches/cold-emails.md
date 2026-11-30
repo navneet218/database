@@ -4729,3 +4729,77 @@ Follow-up, 5 days later on the same thread:
 > Gliped | LinkedIn personal branding for founders
 > 
 > Not relevant? Reply "no" and I won't follow up.
+
+## Batch 23
+
+### Poem Kabra, Zavya (India)
+**Subject:** Zavya's pre-Series A
+
+> Hi Poem,
+> 
+> Congrats on the Rs 22.6 Cr pre-Series A with Daksham and Orios.
+> 
+> Investors, retail partners and future hires will look at the founder behind Zavya. Your move from consulting to building a jewellery brand is a story worth telling there.
+> 
+> We build founder brands on LinkedIn, from positioning to weekly posts.
+> 
+> Open to a quick call?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.
+
+### Prithwish Kundu, Green Aero (India)
+**Subject:** Green Aero's Series A
+
+> Hi Prithwish,
+> 
+> Congrats on the $14M Series A led by Crane Ventures.
+> 
+> Defence partners and engineers will be following Green Aero now. Regular posts on what it takes to build jet engines in India would keep them close as the programme grows.
+> 
+> We build founder brands on LinkedIn, from positioning to weekly posts.
+> 
+> Worth a 15-minute call next week?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.
+
+### Nitin Gupta, Finnable (India)
+**Subject:** Finnable's Series C
+
+> Hi Nitin,
+> 
+> Congrats on the Rs 405 Cr Series C led by Bharat Value Fund.
+> 
+> Salaried borrowers pick lenders they trust. A founder with a banking background explaining credit plainly on LinkedIn would build that trust before they apply.
+> 
+> We build founder brands on LinkedIn, from positioning to weekly posts.
+> 
+> Worth a 15-minute call next week?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.
+
+### Josh Payne, Coframe (US)
+**Subject:** Coframe's Series A
+
+> Hi Josh,
+> 
+> Congrats on the $25M Series A with Khosla and Hanabi.
+> 
+> Growth teams buy tools from people who share real results. Posting what Coframe learns from its experiments would put you in front of them every week.
+> 
+> We build founder brands on LinkedIn, from positioning to weekly posts.
+> 
+> Worth a 15-minute call next week?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.
