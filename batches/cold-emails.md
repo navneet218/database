@@ -4803,3 +4803,41 @@ Follow-up, 5 days later on the same thread:
 > Gliped | LinkedIn personal branding for founders
 > 
 > Not relevant? Reply "no" and I won't follow up.
+
+## Batch 24
+
+### Neeraj Khandelwal, Astrobase (India)
+**Subject:** Astrobase's long build
+
+> Hi Neeraj,
+> 
+> Congrats on the $75M Series A with Peak XV.
+> 
+> The first launch is years away, and engineers, partners and future investors will judge Astrobase by what they hear from you until then. A steady voice on the build keeps them following.
+> 
+> We build founder brands on LinkedIn, from positioning to weekly posts.
+> 
+> Worth a 15-minute call next week?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.
+
+### Omar Hagrass, Trella (MENA)
+**Subject:** Trella in the Gulf
+
+> Hi Omar,
+> 
+> Congrats on the $22M pre-Series C with Beltone, Verod-Kepple and Maersk.
+> 
+> Shippers in Saudi Arabia and the UAE will be meeting Trella for the first time. A founder voice on how freight is shifting in the region would give them a reason to follow.
+> 
+> We build founder brands on LinkedIn, from positioning to weekly posts.
+> 
+> Worth a 15-minute call next week?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.

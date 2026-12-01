@@ -564,6 +564,11 @@ EMAILS = {
         'Hi Nitin,\n\nCongrats on the Rs 405 Cr Series C led by Bharat Value Fund.\n\nSalaried borrowers pick lenders they trust. A founder with a banking background explaining credit plainly on LinkedIn would build that trust before they apply.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
     'Josh Payne': ("Coframe's Series A",
         'Hi Josh,\n\nCongrats on the $25M Series A with Khosla and Hanabi.\n\nGrowth teams buy tools from people who share real results. Posting what Coframe learns from its experiments would put you in front of them every week.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
+    # ---------------- Batch 24 (1 Dec 2026) ----------------
+    'Neeraj Khandelwal': ("Astrobase's long build",
+        'Hi Neeraj,\n\nCongrats on the $75M Series A with Peak XV.\n\nThe first launch is years away, and engineers, partners and future investors will judge Astrobase by what they hear from you until then. A steady voice on the build keeps them following.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
+    'Omar Hagrass': ('Trella in the Gulf',
+        'Hi Omar,\n\nCongrats on the $22M pre-Series C with Beltone, Verod-Kepple and Maersk.\n\nShippers in Saudi Arabia and the UAE will be meeting Trella for the first time. A founder voice on how freight is shifting in the region would give them a reason to follow.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
 }
 
 
