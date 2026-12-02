@@ -569,6 +569,11 @@ EMAILS = {
         'Hi Neeraj,\n\nCongrats on the $75M Series A with Peak XV.\n\nThe first launch is years away, and engineers, partners and future investors will judge Astrobase by what they hear from you until then. A steady voice on the build keeps them following.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
     'Omar Hagrass': ('Trella in the Gulf',
         'Hi Omar,\n\nCongrats on the $22M pre-Series C with Beltone, Verod-Kepple and Maersk.\n\nShippers in Saudi Arabia and the UAE will be meeting Trella for the first time. A founder voice on how freight is shifting in the region would give them a reason to follow.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
+    # ---------------- Batch 25 (2 Dec 2026) ----------------
+    'Abhishek Upperwal': ('Soket and EKA-1',
+        'Hi Abhishek,\n\nCongrats on the seed round and the EKA-1 launch.\n\nSovereign AI is now a public debate, and Soket is part of it. A steady founder voice explaining what EKA-1 does and why it matters would earn trust from enterprises and researchers.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
+    'Trey Benedict': ("Pure's Series A",
+        'Hi Trey,\n\nCongrats on the $12.5M Series A led by a16z.\n\nCoin and metals buyers care most about trust and fair pricing. A founder explaining how Pure keeps prices transparent would give dealers and collectors a reason to follow.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
 }
 
 

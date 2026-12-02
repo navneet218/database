@@ -4841,3 +4841,41 @@ Follow-up, 5 days later on the same thread:
 > Gliped | LinkedIn personal branding for founders
 > 
 > Not relevant? Reply "no" and I won't follow up.
+
+## Batch 25
+
+### Abhishek Upperwal, Soket AI (India)
+**Subject:** Soket and EKA-1
+
+> Hi Abhishek,
+> 
+> Congrats on the seed round and the EKA-1 launch.
+> 
+> Sovereign AI is now a public debate, and Soket is part of it. A steady founder voice explaining what EKA-1 does and why it matters would earn trust from enterprises and researchers.
+> 
+> We build founder brands on LinkedIn, from positioning to weekly posts.
+> 
+> Worth a 15-minute call next week?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.
+
+### Trey Benedict, Pure (US)
+**Subject:** Pure's Series A
+
+> Hi Trey,
+> 
+> Congrats on the $12.5M Series A led by a16z.
+> 
+> Coin and metals buyers care most about trust and fair pricing. A founder explaining how Pure keeps prices transparent would give dealers and collectors a reason to follow.
+> 
+> We build founder brands on LinkedIn, from positioning to weekly posts.
+> 
+> Worth a 15-minute call next week?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.
