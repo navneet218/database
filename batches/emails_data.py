@@ -574,6 +574,11 @@ EMAILS = {
         'Hi Abhishek,\n\nCongrats on the seed round and the EKA-1 launch.\n\nSovereign AI is now a public debate, and Soket is part of it. A steady founder voice explaining what EKA-1 does and why it matters would earn trust from enterprises and researchers.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
     'Trey Benedict': ("Pure's Series A",
         'Hi Trey,\n\nCongrats on the $12.5M Series A led by a16z.\n\nCoin and metals buyers care most about trust and fair pricing. A founder explaining how Pure keeps prices transparent would give dealers and collectors a reason to follow.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
+    # ---------------- Batch 26 (3 Dec 2026) ----------------
+    'Sukesh Shetty': ("Away AI's seed round",
+        'Hi Sukesh,\n\nCongrats on the seed round led by IndiaQuotient.\n\nYou know how flight pricing works from your Cleartrip years. Sharing that on LinkedIn would bring partners and early users to Away AI before the big travel apps notice.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWant the 3-point teardown instead?'),
+    'Simon Rufer': ("CoFlo's seed round",
+        'Hi Simon,\n\nCongrats on the $6M seed led by J2 Ventures.\n\nPharma teams pick delivery partners they trust technically. A few clear posts on why high-viscosity biologics need a new injection would put CoFlo on their radar early.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
 }
 
 

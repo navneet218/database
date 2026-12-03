@@ -4879,3 +4879,41 @@ Follow-up, 5 days later on the same thread:
 > Gliped | LinkedIn personal branding for founders
 > 
 > Not relevant? Reply "no" and I won't follow up.
+
+## Batch 26
+
+### Sukesh Shetty, Away AI (India)
+**Subject:** Away AI's seed round
+
+> Hi Sukesh,
+> 
+> Congrats on the seed round led by IndiaQuotient.
+> 
+> You know how flight pricing works from your Cleartrip years. Sharing that on LinkedIn would bring partners and early users to Away AI before the big travel apps notice.
+> 
+> We build founder brands on LinkedIn, from positioning to weekly posts.
+> 
+> Want the 3-point teardown instead?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.
+
+### Simon Rufer, CoFlo Medical (US)
+**Subject:** CoFlo's seed round
+
+> Hi Simon,
+> 
+> Congrats on the $6M seed led by J2 Ventures.
+> 
+> Pharma teams pick delivery partners they trust technically. A few clear posts on why high-viscosity biologics need a new injection would put CoFlo on their radar early.
+> 
+> We build founder brands on LinkedIn, from positioning to weekly posts.
+> 
+> Worth a 15-minute call next week?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.
