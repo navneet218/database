@@ -579,6 +579,17 @@ EMAILS = {
         'Hi Sukesh,\n\nCongrats on the seed round led by IndiaQuotient.\n\nYou know how flight pricing works from your Cleartrip years. Sharing that on LinkedIn would bring partners and early users to Away AI before the big travel apps notice.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWant the 3-point teardown instead?'),
     'Simon Rufer': ("CoFlo's seed round",
         'Hi Simon,\n\nCongrats on the $6M seed led by J2 Ventures.\n\nPharma teams pick delivery partners they trust technically. A few clear posts on why high-viscosity biologics need a new injection would put CoFlo on their radar early.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
+    # ---------------- Batch 27 (4 Dec 2026) ----------------
+    'Rupanshi Agarwal': ("QUA's first round",
+        "Hi Rupanshi,\n\nCongrats on raising about Rs 7 crore from Spotlight, QUA's first outside money.\n\nReaching Rs 20 crore ARR before raising is a story working women on LinkedIn would follow. They are also QUA's buyers, and they would rather hear it from you than from an ad.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?"),
+    'Vaibhav Khanna': ("EzStays' new round",
+        "Hi Vaibhav,\n\nCongrats on EzStays' new funding round.\n\nYou run student housing with a CFO's eye, and that is rare in the space. Parents, colleges and property owners all decide on trust, and a founder voice on LinkedIn earns it before they ever visit a hostel.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?"),
+    'Salman Al-Mutairi': ('NJD Games going global',
+        'Hi Salman,\n\nCongrats on the $1.1M seed co-led by Impact46 and Merak Capital.\n\nKing of Hajwala passing 5 million installs is a story publishers and game developers want to hear from the founder. So far that story has come out mostly through press coverage.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
+    'Ananth Manivannan': ("Resolvd's seed round",
+        'Hi Ananth,\n\nCongrats on the seed round led by Flare Capital Partners.\n\nHospital finance teams are wary of AI until they trust the people behind it. Plain posts from you on what an AI worker actually fixes in supply chain finance would build that trust before the first sales call.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
+    'Andrew Green': ("NanosVet's seed round",
+        "Hi Andrew,\n\nCongrats on closing NanosVet's seed round.\n\nAnyone who has tried to give a dog a pill gets the problem right away. Posts from you on why pet medicine needs a better format would reach vets and distributors before your sales team does.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?"),
 }
 
 

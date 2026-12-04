@@ -4917,3 +4917,95 @@ Follow-up, 5 days later on the same thread:
 > Gliped | LinkedIn personal branding for founders
 > 
 > Not relevant? Reply "no" and I won't follow up.
+
+## Batch 27
+
+### Rupanshi Agarwal, QUA (India)
+**Subject:** QUA's first round
+
+> Hi Rupanshi,
+> 
+> Congrats on raising about Rs 7 crore from Spotlight, QUA's first outside money.
+> 
+> Reaching Rs 20 crore ARR before raising is a story working women on LinkedIn would follow. They are also QUA's buyers, and they would rather hear it from you than from an ad.
+> 
+> We build founder brands on LinkedIn, from positioning to weekly posts.
+> 
+> Worth a 15-minute call next week?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.
+
+### Vaibhav Khanna, EzStays (India)
+**Subject:** EzStays' new round
+
+> Hi Vaibhav,
+> 
+> Congrats on EzStays' new funding round.
+> 
+> You run student housing with a CFO's eye, and that is rare in the space. Parents, colleges and property owners all decide on trust, and a founder voice on LinkedIn earns it before they ever visit a hostel.
+> 
+> We build founder brands on LinkedIn, from positioning to weekly posts.
+> 
+> Worth a 15-minute call next week?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.
+
+### Salman Al-Mutairi, NJD Games (MENA)
+**Subject:** NJD Games going global
+
+> Hi Salman,
+> 
+> Congrats on the $1.1M seed co-led by Impact46 and Merak Capital.
+> 
+> King of Hajwala passing 5 million installs is a story publishers and game developers want to hear from the founder. So far that story has come out mostly through press coverage.
+> 
+> We build founder brands on LinkedIn, from positioning to weekly posts.
+> 
+> Worth a 15-minute call next week?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.
+
+### Ananth Manivannan, Resolvd (US)
+**Subject:** Resolvd's seed round
+
+> Hi Ananth,
+> 
+> Congrats on the seed round led by Flare Capital Partners.
+> 
+> Hospital finance teams are wary of AI until they trust the people behind it. Plain posts from you on what an AI worker actually fixes in supply chain finance would build that trust before the first sales call.
+> 
+> We build founder brands on LinkedIn, from positioning to weekly posts.
+> 
+> Worth a 15-minute call next week?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.
+
+### Andrew Green, NanosVet (US)
+**Subject:** NanosVet's seed round
+
+> Hi Andrew,
+> 
+> Congrats on closing NanosVet's seed round.
+> 
+> Anyone who has tried to give a dog a pill gets the problem right away. Posts from you on why pet medicine needs a better format would reach vets and distributors before your sales team does.
+> 
+> We build founder brands on LinkedIn, from positioning to weekly posts.
+> 
+> Worth a 15-minute call next week?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.
