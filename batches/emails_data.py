@@ -590,6 +590,19 @@ EMAILS = {
         'Hi Ananth,\n\nCongrats on the seed round led by Flare Capital Partners.\n\nHospital finance teams are wary of AI until they trust the people behind it. Plain posts from you on what an AI worker actually fixes in supply chain finance would build that trust before the first sales call.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
     'Andrew Green': ("NanosVet's seed round",
         "Hi Andrew,\n\nCongrats on closing NanosVet's seed round.\n\nAnyone who has tried to give a dog a pill gets the problem right away. Posts from you on why pet medicine needs a better format would reach vets and distributors before your sales team does.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?"),
+    # ---------------- Batch 28 (7 Dec 2026) ----------------
+    'Raghuveer Malik': ("Ambak's Series A",
+        "Hi Raghuveer,\n\nCongrats on the $15M Series A co-led by Z47 and Quona.\n\nAmbak now needs agents and developers in five new cities to trust it fast. You have run distribution at Policybazaar and written about money for Outlook, so the voice is there. What's usually missing is a steady rhythm.\n\nWe help founders build that rhythm on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?"),
+    'Pinak Dattaray': ("Ripik.ai's Series B",
+        'Hi Pinak,\n\nCongrats on the $14M Series B led by Gaja Capital.\n\nYou have 250 deployments worth of factory stories. Plant heads in steel and cement buy from people they trust, and a few posts a month from you would reach them before your sales team does.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
+    'Akash Valia': ("Secret Alchemist's next stage",
+        'Hi Akash,\n\nCongrats on the $6M round, with Unilever Ventures and DSG backing Secret Alchemist again.\n\nSamantha brings consumer reach. Retail partners and distributors want to hear from the operator, and your years in ecommerce and at PharmEasy are a story they would follow on LinkedIn.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
+    'Mohammed Al-Saad': ('Nitx after the seed',
+        'Hi Mohammed,\n\nCongrats on the SAR 15 million seed co-led by Rua Growth Fund and Next Ventures.\n\nBrand and agency leaders in the Gulf are on LinkedIn every day. Posts from you on where Saudi advertising is heading would put Nitx in front of them before a pitch meeting.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
+    'Yash Patel': ("Legion's Utah pilot",
+        'Hi Yash,\n\nCongrats on the $17M Series A led by Nava Ventures.\n\nAI renewing psychiatric prescriptions will draw questions from clinicians and regulators. Explaining the safeguards yourself on LinkedIn lets you shape that conversation early.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
+    'Max Spero': ('Pangram after the Series A',
+        "Hi Max,\n\nCongrats on Pangram's $50M Series A.\n\nYou already get press coverage. Turning those moments into a steady LinkedIn rhythm keeps you in front of publishers and schools between news cycles, without eating your week.\n\nWe help founders keep a steady LinkedIn presence, from positioning to weekly posts.\n\nWorth a 15-minute call next week?"),
 }
 
 

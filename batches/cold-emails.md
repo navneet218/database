@@ -5009,3 +5009,113 @@ Follow-up, 5 days later on the same thread:
 > Gliped | LinkedIn personal branding for founders
 > 
 > Not relevant? Reply "no" and I won't follow up.
+
+## Batch 28
+
+### Raghuveer Malik, Ambak (India)
+**Subject:** Ambak's Series A
+
+> Hi Raghuveer,
+> 
+> Congrats on the $15M Series A co-led by Z47 and Quona.
+> 
+> Ambak now needs agents and developers in five new cities to trust it fast. You have run distribution at Policybazaar and written about money for Outlook, so the voice is there. What's usually missing is a steady rhythm.
+> 
+> We help founders build that rhythm on LinkedIn, from positioning to weekly posts.
+> 
+> Worth a 15-minute call next week?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.
+
+### Pinak Dattaray, Ripik.ai (India)
+**Subject:** Ripik.ai's Series B
+
+> Hi Pinak,
+> 
+> Congrats on the $14M Series B led by Gaja Capital.
+> 
+> You have 250 deployments worth of factory stories. Plant heads in steel and cement buy from people they trust, and a few posts a month from you would reach them before your sales team does.
+> 
+> We build founder brands on LinkedIn, from positioning to weekly posts.
+> 
+> Worth a 15-minute call next week?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.
+
+### Akash Valia, Secret Alchemist (India)
+**Subject:** Secret Alchemist's next stage
+
+> Hi Akash,
+> 
+> Congrats on the $6M round, with Unilever Ventures and DSG backing Secret Alchemist again.
+> 
+> Samantha brings consumer reach. Retail partners and distributors want to hear from the operator, and your years in ecommerce and at PharmEasy are a story they would follow on LinkedIn.
+> 
+> We build founder brands on LinkedIn, from positioning to weekly posts.
+> 
+> Worth a 15-minute call next week?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.
+
+### Mohammed Al-Saad, Nitx (MENA)
+**Subject:** Nitx after the seed
+
+> Hi Mohammed,
+> 
+> Congrats on the SAR 15 million seed co-led by Rua Growth Fund and Next Ventures.
+> 
+> Brand and agency leaders in the Gulf are on LinkedIn every day. Posts from you on where Saudi advertising is heading would put Nitx in front of them before a pitch meeting.
+> 
+> We build founder brands on LinkedIn, from positioning to weekly posts.
+> 
+> Worth a 15-minute call next week?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.
+
+### Yash Patel, Legion Health (US)
+**Subject:** Legion's Utah pilot
+
+> Hi Yash,
+> 
+> Congrats on the $17M Series A led by Nava Ventures.
+> 
+> AI renewing psychiatric prescriptions will draw questions from clinicians and regulators. Explaining the safeguards yourself on LinkedIn lets you shape that conversation early.
+> 
+> We build founder brands on LinkedIn, from positioning to weekly posts.
+> 
+> Worth a 15-minute call next week?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.
+
+### Max Spero, Pangram (US)
+**Subject:** Pangram after the Series A
+
+> Hi Max,
+> 
+> Congrats on Pangram's $50M Series A.
+> 
+> You already get press coverage. Turning those moments into a steady LinkedIn rhythm keeps you in front of publishers and schools between news cycles, without eating your week.
+> 
+> We help founders keep a steady LinkedIn presence, from positioning to weekly posts.
+> 
+> Worth a 15-minute call next week?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.
