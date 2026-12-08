@@ -603,6 +603,13 @@ EMAILS = {
         'Hi Yash,\n\nCongrats on the $17M Series A led by Nava Ventures.\n\nAI renewing psychiatric prescriptions will draw questions from clinicians and regulators. Explaining the safeguards yourself on LinkedIn lets you shape that conversation early.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
     'Max Spero': ('Pangram after the Series A',
         "Hi Max,\n\nCongrats on Pangram's $50M Series A.\n\nYou already get press coverage. Turning those moments into a steady LinkedIn rhythm keeps you in front of publishers and schools between news cycles, without eating your week.\n\nWe help founders keep a steady LinkedIn presence, from positioning to weekly posts.\n\nWorth a 15-minute call next week?"),
+    # ---------------- Batch 29 (8 Dec 2026) ----------------
+    'Alekh Sanghera': ("FarMart's Series C",
+        'Hi Alekh,\n\nCongrats on the $35M Series C co-led by Impact Fund Denmark, Orios and BIO.\n\nEnterprise food buyers and impact investors are both deciding whom to trust in agrifood. A steady LinkedIn voice from you on how the supply chain really works would reach both, alongside whatever your team already puts out.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
+    'Vedant Gupte': ("Trackk's new round",
+        'Hi Vedant,\n\nCongrats on the new round led by Z47.\n\nYou see how young India actually invests every day. Shared on LinkedIn, that data is a story the hires, partners and future investors Trackk needs would follow.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
+    'Sam Frishman': ("Polarity Surgical's seed",
+        'Hi Sam,\n\nCongrats on the $10.5M seed backed by Founders Fund.\n\nRadiologists and hospital buyers need to trust a surgical robot long before they use one. Plain posts from you on how procedures inside a live MRI work would build that trust during the FDA process.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
 }
 
 

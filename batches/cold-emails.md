@@ -5119,3 +5119,59 @@ Follow-up, 5 days later on the same thread:
 > Gliped | LinkedIn personal branding for founders
 > 
 > Not relevant? Reply "no" and I won't follow up.
+
+## Batch 29
+
+### Alekh Sanghera, FarMart (India)
+**Subject:** FarMart's Series C
+
+> Hi Alekh,
+> 
+> Congrats on the $35M Series C co-led by Impact Fund Denmark, Orios and BIO.
+> 
+> Enterprise food buyers and impact investors are both deciding whom to trust in agrifood. A steady LinkedIn voice from you on how the supply chain really works would reach both, alongside whatever your team already puts out.
+> 
+> We build founder brands on LinkedIn, from positioning to weekly posts.
+> 
+> Worth a 15-minute call next week?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.
+
+### Vedant Gupte, Trackk (India)
+**Subject:** Trackk's new round
+
+> Hi Vedant,
+> 
+> Congrats on the new round led by Z47.
+> 
+> You see how young India actually invests every day. Shared on LinkedIn, that data is a story the hires, partners and future investors Trackk needs would follow.
+> 
+> We build founder brands on LinkedIn, from positioning to weekly posts.
+> 
+> Worth a 15-minute call next week?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.
+
+### Sam Frishman, Polarity Surgical (US)
+**Subject:** Polarity Surgical's seed
+
+> Hi Sam,
+> 
+> Congrats on the $10.5M seed backed by Founders Fund.
+> 
+> Radiologists and hospital buyers need to trust a surgical robot long before they use one. Plain posts from you on how procedures inside a live MRI work would build that trust during the FDA process.
+> 
+> We build founder brands on LinkedIn, from positioning to weekly posts.
+> 
+> Worth a 15-minute call next week?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.
