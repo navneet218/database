@@ -1,4 +1,4 @@
-"""Build Gliped_Outreach_Tracker.xlsx from batch 01 (markdown + CSV), batch 02 (batch02_data.py), batch 03 (batch03_data.py), batch 04 (batch04_data.py), batch 05 (batch05_data.py), batch 06 (batch06_data.py), batch 07 (batch07_data.py), batch 08 (batch08_data.py), batch 09 (batch09_data.py), batch 10 (batch10_data.py), batch 11 (batch11_data.py), batch 12 (batch12_data.py), batch 13 (batch13_data.py), batch 14 (batch14_data.py), batch 15 (batch15_data.py), batch 16 (batch16_data.py), batch 17 (batch17_data.py), batch 18 (batch18_data.py), batch 19 (batch19_data.py), batch 20 (batch20_data.py), batch 21 (batch21_data.py), batch 22 (batch22_data.py), batch 23 (batch23_data.py), batch 24 (batch24_data.py), batch 25 (batch25_data.py), batch 26 (batch26_data.py), batch 27 (batch27_data.py), batch 28 (batch28_data.py) and batch 29 (batch29_data.py).
+"""Build Gliped_Outreach_Tracker.xlsx from batch 01 (markdown + CSV), batch 02 (batch02_data.py), batch 03 (batch03_data.py), batch 04 (batch04_data.py), batch 05 (batch05_data.py), batch 06 (batch06_data.py), batch 07 (batch07_data.py), batch 08 (batch08_data.py), batch 09 (batch09_data.py), batch 10 (batch10_data.py), batch 11 (batch11_data.py), batch 12 (batch12_data.py), batch 13 (batch13_data.py), batch 14 (batch14_data.py), batch 15 (batch15_data.py), batch 16 (batch16_data.py), batch 17 (batch17_data.py), batch 18 (batch18_data.py), batch 19 (batch19_data.py), batch 20 (batch20_data.py), batch 21 (batch21_data.py), batch 22 (batch22_data.py), batch 23 (batch23_data.py), batch 24 (batch24_data.py), batch 25 (batch25_data.py), batch 26 (batch26_data.py), batch 27 (batch27_data.py), batch 28 (batch28_data.py), batch 29 (batch29_data.py) and batch 30 (batch30_data.py).
 
 Run from the batches/ folder:  python3 build_tracker.py
 """
@@ -40,6 +40,7 @@ import batch26_data as b26
 import batch27_data as b27
 import batch28_data as b28
 import batch29_data as b29
+import batch30_data as b30
 import emails_data as em
 
 # Verified work emails found via Prospeo (name,email,status,method,note)
@@ -107,7 +108,7 @@ def trigger_month(l):
     return ""
 
 
-leads = parse_batch01() + from_module(b2) + from_module(b3) + from_module(b4) + from_module(b5) + from_module(b6) + from_module(b7) + from_module(b8) + from_module(b9) + from_module(b10) + from_module(b11) + from_module(b12) + from_module(b13) + from_module(b14) + from_module(b15) + from_module(b16) + from_module(b17) + from_module(b18) + from_module(b19) + from_module(b20) + from_module(b21) + from_module(b22) + from_module(b23) + from_module(b24) + from_module(b25) + from_module(b26) + from_module(b27) + from_module(b28) + from_module(b29)
+leads = parse_batch01() + from_module(b2) + from_module(b3) + from_module(b4) + from_module(b5) + from_module(b6) + from_module(b7) + from_module(b8) + from_module(b9) + from_module(b10) + from_module(b11) + from_module(b12) + from_module(b13) + from_module(b14) + from_module(b15) + from_module(b16) + from_module(b17) + from_module(b18) + from_module(b19) + from_module(b20) + from_module(b21) + from_module(b22) + from_module(b23) + from_module(b24) + from_module(b25) + from_module(b26) + from_module(b27) + from_module(b28) + from_module(b29) + from_module(b30)
 for i, l in enumerate(leads, 1):
     l["id"] = f"G{i:03d}"
 

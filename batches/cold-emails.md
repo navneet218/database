@@ -5175,3 +5175,23 @@ Follow-up, 5 days later on the same thread:
 > Gliped | LinkedIn personal branding for founders
 > 
 > Not relevant? Reply "no" and I won't follow up.
+
+## Batch 30
+
+### Rajan Bajaj, slice (India)
+**Subject:** slice as a bank
+
+> Hi Rajan,
+> 
+> Congrats on slice's new funding round.
+> 
+> Going from a card startup to a bank means depositors, regulators and senior hires all need to trust the people behind it. A steady LinkedIn voice from you on how a UPI-first bank works would build that, working alongside your comms team.
+> 
+> We build founder brands on LinkedIn, from positioning to weekly posts.
+> 
+> Worth a 15-minute call next week?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.

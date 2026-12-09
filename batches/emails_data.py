@@ -610,6 +610,9 @@ EMAILS = {
         'Hi Vedant,\n\nCongrats on the new round led by Z47.\n\nYou see how young India actually invests every day. Shared on LinkedIn, that data is a story the hires, partners and future investors Trackk needs would follow.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
     'Sam Frishman': ("Polarity Surgical's seed",
         'Hi Sam,\n\nCongrats on the $10.5M seed backed by Founders Fund.\n\nRadiologists and hospital buyers need to trust a surgical robot long before they use one. Plain posts from you on how procedures inside a live MRI work would build that trust during the FDA process.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
+    # ---------------- Batch 30 (9 Dec 2026) ----------------
+    'Rajan Bajaj': ('slice as a bank',
+        "Hi Rajan,\n\nCongrats on slice's new funding round.\n\nGoing from a card startup to a bank means depositors, regulators and senior hires all need to trust the people behind it. A steady LinkedIn voice from you on how a UPI-first bank works would build that, working alongside your comms team.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?"),
 }
 
 
