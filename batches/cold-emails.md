@@ -5195,3 +5195,41 @@ Follow-up, 5 days later on the same thread:
 > Gliped | LinkedIn personal branding for founders
 > 
 > Not relevant? Reply "no" and I won't follow up.
+
+## Batch 31
+
+### Harini Rajagopalan, Basil (India)
+**Subject:** Basil's Series A
+
+> Hi Harini,
+> 
+> Congrats on Basil's Series A led by Vertex, with Prime backing you again.
+> 
+> Basil is hiring leaders while moving into bags and bottles. Your years running product at Amazon and brands at J&J are a story senior hires and retail partners would follow on LinkedIn.
+> 
+> We build founder brands on LinkedIn, from positioning to weekly posts.
+> 
+> Worth a 15-minute call next week?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.
+
+### Momčilo Mrkaić, Hoid (US)
+**Subject:** Hoid's seed round
+
+> Hi Momčilo,
+> 
+> Congrats on the $7.8M seed led by Inovo.vc.
+> 
+> ML platform leads want to trust an inference tool before they try it. Plain posts from you on why tuning for each chip is the bottleneck would build that trust before your first benchmark ships.
+> 
+> We build founder brands on LinkedIn, from positioning to weekly posts.
+> 
+> Worth a 15-minute call next week?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.

@@ -613,6 +613,11 @@ EMAILS = {
     # ---------------- Batch 30 (9 Dec 2026) ----------------
     'Rajan Bajaj': ('slice as a bank',
         "Hi Rajan,\n\nCongrats on slice's new funding round.\n\nGoing from a card startup to a bank means depositors, regulators and senior hires all need to trust the people behind it. A steady LinkedIn voice from you on how a UPI-first bank works would build that, working alongside your comms team.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?"),
+    # ---------------- Batch 31 (10 Dec 2026) ----------------
+    'Harini Rajagopalan': ("Basil's Series A",
+        "Hi Harini,\n\nCongrats on Basil's Series A led by Vertex, with Prime backing you again.\n\nBasil is hiring leaders while moving into bags and bottles. Your years running product at Amazon and brands at J&J are a story senior hires and retail partners would follow on LinkedIn.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?"),
+    'Momčilo Mrkaić': ("Hoid's seed round",
+        'Hi Momčilo,\n\nCongrats on the $7.8M seed led by Inovo.vc.\n\nML platform leads want to trust an inference tool before they try it. Plain posts from you on why tuning for each chip is the bottleneck would build that trust before your first benchmark ships.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
 }
 
 
