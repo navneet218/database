@@ -5233,3 +5233,59 @@ Follow-up, 5 days later on the same thread:
 > Gliped | LinkedIn personal branding for founders
 > 
 > Not relevant? Reply "no" and I won't follow up.
+
+## Batch 32
+
+### Utkrishta Kumar, Oolka (India)
+**Subject:** Oolka's Series B
+
+> Hi Utkrishta,
+> 
+> Congrats on the Series B led by Bessemer.
+> 
+> Credit is a trust business, and Oolka is growing fast. You helped scale Meesho, and that story plus what Oolka sees in how Indians manage credit would reach lenders, partners and senior hires on LinkedIn.
+> 
+> We build founder brands on LinkedIn, from positioning to weekly posts.
+> 
+> Worth a 15-minute call next week?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.
+
+### Ganesh Sonawane, Frido (India)
+**Subject:** Frido's new round
+
+> Hi Ganesh,
+> 
+> Congrats on the new round with Claypond Capital and OrbiMed.
+> 
+> Frido now sells to corporate wellness teams as well as consumers, and those buyers are on LinkedIn. Your path from Bajaj Auto R&D to designing for pain-free living is a story they would follow.
+> 
+> We build founder brands on LinkedIn, from positioning to weekly posts.
+> 
+> Worth a 15-minute call next week?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.
+
+### Saad Aljadhai, Mawj (MENA)
+**Subject:** Mawj's Series A
+
+> Hi Saad,
+> 
+> Congrats on the Series A led by SEEDRA Ventures.
+> 
+> CX leaders across the Gulf are choosing which AI agents to trust with their customers. Posts from you on what Mawj learns from Arabic customer calls would reach them before a pitch.
+> 
+> We build founder brands on LinkedIn, from positioning to weekly posts.
+> 
+> Worth a 15-minute call next week?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.

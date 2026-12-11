@@ -618,6 +618,13 @@ EMAILS = {
         "Hi Harini,\n\nCongrats on Basil's Series A led by Vertex, with Prime backing you again.\n\nBasil is hiring leaders while moving into bags and bottles. Your years running product at Amazon and brands at J&J are a story senior hires and retail partners would follow on LinkedIn.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?"),
     'Momčilo Mrkaić': ("Hoid's seed round",
         'Hi Momčilo,\n\nCongrats on the $7.8M seed led by Inovo.vc.\n\nML platform leads want to trust an inference tool before they try it. Plain posts from you on why tuning for each chip is the bottleneck would build that trust before your first benchmark ships.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
+    # ---------------- Batch 32 (11 Dec 2026) ----------------
+    'Utkrishta Kumar': ("Oolka's Series B",
+        'Hi Utkrishta,\n\nCongrats on the Series B led by Bessemer.\n\nCredit is a trust business, and Oolka is growing fast. You helped scale Meesho, and that story plus what Oolka sees in how Indians manage credit would reach lenders, partners and senior hires on LinkedIn.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
+    'Ganesh Sonawane': ("Frido's new round",
+        'Hi Ganesh,\n\nCongrats on the new round with Claypond Capital and OrbiMed.\n\nFrido now sells to corporate wellness teams as well as consumers, and those buyers are on LinkedIn. Your path from Bajaj Auto R&D to designing for pain-free living is a story they would follow.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
+    'Saad Aljadhai': ("Mawj's Series A",
+        'Hi Saad,\n\nCongrats on the Series A led by SEEDRA Ventures.\n\nCX leaders across the Gulf are choosing which AI agents to trust with their customers. Posts from you on what Mawj learns from Arabic customer calls would reach them before a pitch.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
 }
 
 
