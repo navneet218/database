@@ -625,6 +625,15 @@ EMAILS = {
         'Hi Ganesh,\n\nCongrats on the new round with Claypond Capital and OrbiMed.\n\nFrido now sells to corporate wellness teams as well as consumers, and those buyers are on LinkedIn. Your path from Bajaj Auto R&D to designing for pain-free living is a story they would follow.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
     'Saad Aljadhai': ("Mawj's Series A",
         'Hi Saad,\n\nCongrats on the Series A led by SEEDRA Ventures.\n\nCX leaders across the Gulf are choosing which AI agents to trust with their customers. Posts from you on what Mawj learns from Arabic customer calls would reach them before a pitch.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
+    # ---------------- Batch 33 (14 Dec 2026) ----------------
+    'Vaibhav Tambe': ("TBX's Series C",
+        'Hi Vaibhav,\n\nCongrats on the $30M Series C led by Unbound.\n\nTreasury heads and bank partners in the Middle East and US do not know TBX yet. A steady LinkedIn voice from you on how corporate banking infrastructure should work would reach them before your sales team does.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
+    'Elie Nasr': ("OORI's seed round",
+        'Hi Elie,\n\nCongrats on the seed round co-led by Bunat Ventures and Ibtikar Holding.\n\nInvestors put money into private markets when they trust the people behind the platform. Plain posts from you on how Shariah-compliant private investing works would build that trust across Saudi Arabia.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
+    'Wassim Berro': ("Burger Index's seed round",
+        'Hi Wassim,\n\nCongrats on the $4M seed led by Vision Ventures.\n\nRestaurant groups and food brands across the Gulf watch prices and menus closely. Short posts from you on what Burger Index sees in that data would put you in front of them before a demo.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
+    'Olivier Causse': ('Zoomlogi out of stealth',
+        'Hi Olivier,\n\nCongrats on coming out of stealth with $28M, led by General Catalyst.\n\nBiopharma and hospital buyers are meeting Zoomlogi for the first time. Posts from you on why critical shipments fail would introduce the company to them before the first sales call.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
 }
 
 

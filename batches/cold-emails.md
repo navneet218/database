@@ -5289,3 +5289,77 @@ Follow-up, 5 days later on the same thread:
 > Gliped | LinkedIn personal branding for founders
 > 
 > Not relevant? Reply "no" and I won't follow up.
+
+## Batch 33
+
+### Vaibhav Tambe, TBX (formerly TransBnk) (India)
+**Subject:** TBX's Series C
+
+> Hi Vaibhav,
+> 
+> Congrats on the $30M Series C led by Unbound.
+> 
+> Treasury heads and bank partners in the Middle East and US do not know TBX yet. A steady LinkedIn voice from you on how corporate banking infrastructure should work would reach them before your sales team does.
+> 
+> We build founder brands on LinkedIn, from positioning to weekly posts.
+> 
+> Worth a 15-minute call next week?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.
+
+### Elie Nasr, OORI (MENA)
+**Subject:** OORI's seed round
+
+> Hi Elie,
+> 
+> Congrats on the seed round co-led by Bunat Ventures and Ibtikar Holding.
+> 
+> Investors put money into private markets when they trust the people behind the platform. Plain posts from you on how Shariah-compliant private investing works would build that trust across Saudi Arabia.
+> 
+> We build founder brands on LinkedIn, from positioning to weekly posts.
+> 
+> Worth a 15-minute call next week?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.
+
+### Wassim Berro, Burger Index (MENA)
+**Subject:** Burger Index's seed round
+
+> Hi Wassim,
+> 
+> Congrats on the $4M seed led by Vision Ventures.
+> 
+> Restaurant groups and food brands across the Gulf watch prices and menus closely. Short posts from you on what Burger Index sees in that data would put you in front of them before a demo.
+> 
+> We build founder brands on LinkedIn, from positioning to weekly posts.
+> 
+> Worth a 15-minute call next week?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.
+
+### Olivier Causse, Zoomlogi (US)
+**Subject:** Zoomlogi out of stealth
+
+> Hi Olivier,
+> 
+> Congrats on coming out of stealth with $28M, led by General Catalyst.
+> 
+> Biopharma and hospital buyers are meeting Zoomlogi for the first time. Posts from you on why critical shipments fail would introduce the company to them before the first sales call.
+> 
+> We build founder brands on LinkedIn, from positioning to weekly posts.
+> 
+> Worth a 15-minute call next week?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.
