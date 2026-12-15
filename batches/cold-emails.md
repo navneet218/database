@@ -5363,3 +5363,77 @@ Follow-up, 5 days later on the same thread:
 > Gliped | LinkedIn personal branding for founders
 > 
 > Not relevant? Reply "no" and I won't follow up.
+
+## Batch 34
+
+### Dhvanil Sheth, Skillmatics (India)
+**Subject:** Skillmatics' new round
+
+> Hi Dhvanil,
+> 
+> Congrats on the new round led by Premji Invest.
+> 
+> Retail buyers and senior hires around the world are watching Skillmatics now. Your story of building a global games brand from India would reach them on LinkedIn in a way product ads cannot.
+> 
+> We build founder brands on LinkedIn, from positioning to weekly posts.
+> 
+> Worth a 15-minute call next week?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.
+
+### Rohit Chouhan, Nabhdrishti Aerospace (India)
+**Subject:** Nabhdrishti's new round
+
+> Hi Rohit,
+> 
+> Congrats on Nabhdrishti's new funding round.
+> 
+> Defence buyers and the engineers you want to hire decide quickly whom to trust in Indian propulsion. Posts from you on what it takes to build an engine here would reach both.
+> 
+> We build founder brands on LinkedIn, from positioning to weekly posts.
+> 
+> Worth a 15-minute call next week?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.
+
+### Daniel Alimov, Retailhub (MENA)
+**Subject:** Retailhub's seed round
+
+> Hi Daniel,
+> 
+> Congrats on the $1.2M seed led by 21 Ventures.
+> 
+> Category and supply chain heads across the GCC decide on data partners through people they know. Posts from you on what 400,000 shelf images a day show about empty shelves would put Retailhub in front of them.
+> 
+> We build founder brands on LinkedIn, from positioning to weekly posts.
+> 
+> Worth a 15-minute call next week?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.
+
+### Brendan Falk, Hercules (US)
+**Subject:** Hercules' Series A
+
+> Hi Brendan,
+> 
+> Congrats on the $41M Series A led by General Catalyst.
+> 
+> Operators thinking about leaving Salesforce or SAP want to hear from the founder before they switch. Stories like the plumbing company that built its own ERP, told by you on LinkedIn, would reach them.
+> 
+> We build founder brands on LinkedIn, from positioning to weekly posts.
+> 
+> Worth a 15-minute call next week?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.

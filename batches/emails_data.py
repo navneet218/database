@@ -634,6 +634,15 @@ EMAILS = {
         'Hi Wassim,\n\nCongrats on the $4M seed led by Vision Ventures.\n\nRestaurant groups and food brands across the Gulf watch prices and menus closely. Short posts from you on what Burger Index sees in that data would put you in front of them before a demo.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
     'Olivier Causse': ('Zoomlogi out of stealth',
         'Hi Olivier,\n\nCongrats on coming out of stealth with $28M, led by General Catalyst.\n\nBiopharma and hospital buyers are meeting Zoomlogi for the first time. Posts from you on why critical shipments fail would introduce the company to them before the first sales call.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
+    # ---------------- Batch 34 (15 Dec 2026) ----------------
+    'Dhvanil Sheth': ("Skillmatics' new round",
+        'Hi Dhvanil,\n\nCongrats on the new round led by Premji Invest.\n\nRetail buyers and senior hires around the world are watching Skillmatics now. Your story of building a global games brand from India would reach them on LinkedIn in a way product ads cannot.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
+    'Rohit Chouhan': ("Nabhdrishti's new round",
+        "Hi Rohit,\n\nCongrats on Nabhdrishti's new funding round.\n\nDefence buyers and the engineers you want to hire decide quickly whom to trust in Indian propulsion. Posts from you on what it takes to build an engine here would reach both.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?"),
+    'Daniel Alimov': ("Retailhub's seed round",
+        'Hi Daniel,\n\nCongrats on the $1.2M seed led by 21 Ventures.\n\nCategory and supply chain heads across the GCC decide on data partners through people they know. Posts from you on what 400,000 shelf images a day show about empty shelves would put Retailhub in front of them.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
+    'Brendan Falk': ("Hercules' Series A",
+        'Hi Brendan,\n\nCongrats on the $41M Series A led by General Catalyst.\n\nOperators thinking about leaving Salesforce or SAP want to hear from the founder before they switch. Stories like the plumbing company that built its own ERP, told by you on LinkedIn, would reach them.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
 }
 
 
