@@ -643,6 +643,9 @@ EMAILS = {
         'Hi Daniel,\n\nCongrats on the $1.2M seed led by 21 Ventures.\n\nCategory and supply chain heads across the GCC decide on data partners through people they know. Posts from you on what 400,000 shelf images a day show about empty shelves would put Retailhub in front of them.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
     'Brendan Falk': ("Hercules' Series A",
         'Hi Brendan,\n\nCongrats on the $41M Series A led by General Catalyst.\n\nOperators thinking about leaving Salesforce or SAP want to hear from the founder before they switch. Stories like the plumbing company that built its own ERP, told by you on LinkedIn, would reach them.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
+    # ---------------- Batch 35 (16 Dec 2026) ----------------
+    'Sohaib Khan': ("Hazen.ai's Series A",
+        "Hi Sohaib,\n\nCongrats on the Series A led by IMPACT46.\n\nTransport officials and smart-city teams buy from people they trust, and they read LinkedIn. Your path from computer science professor to CEO, plus what Hazen.ai's cameras show about road safety, would reach them before a tender.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?"),
 }
 
 

@@ -5437,3 +5437,23 @@ Follow-up, 5 days later on the same thread:
 > Gliped | LinkedIn personal branding for founders
 > 
 > Not relevant? Reply "no" and I won't follow up.
+
+## Batch 35
+
+### Sohaib Khan, Hazen.ai (MENA)
+**Subject:** Hazen.ai's Series A
+
+> Hi Sohaib,
+> 
+> Congrats on the Series A led by IMPACT46.
+> 
+> Transport officials and smart-city teams buy from people they trust, and they read LinkedIn. Your path from computer science professor to CEO, plus what Hazen.ai's cameras show about road safety, would reach them before a tender.
+> 
+> We build founder brands on LinkedIn, from positioning to weekly posts.
+> 
+> Worth a 15-minute call next week?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.
