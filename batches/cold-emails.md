@@ -5457,3 +5457,41 @@ Follow-up, 5 days later on the same thread:
 > Gliped | LinkedIn personal branding for founders
 > 
 > Not relevant? Reply "no" and I won't follow up.
+
+## Batch 36
+
+### Lokesh Kabdal, VyomIC (India)
+**Subject:** VyomIC's new round
+
+> Hi Lokesh,
+> 
+> Congrats on the new round led by Rainmatter.
+> 
+> Defence and telecom buyers need to trust a startup building navigation satellites. Your path from Avishkar Hyperloop to VyomIC, and plain posts on why India needs its own positioning system, would reach them and the engineers you want to hire.
+> 
+> We build founder brands on LinkedIn, from positioning to weekly posts.
+> 
+> Worth a 15-minute call next week?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.
+
+### Ayman El-Sawy, Bokra (MENA)
+**Subject:** Bokra's next round
+
+> Hi Ayman,
+> 
+> Congrats on the pre-Series A led by Sawari Ventures.
+> 
+> People put their savings into platforms whose founders they trust. Plain posts from you on how Sharia-compliant, asset-backed investing works would build that trust in Egypt and in Nigeria as you expand.
+> 
+> We build founder brands on LinkedIn, from positioning to weekly posts.
+> 
+> Worth a 15-minute call next week?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.

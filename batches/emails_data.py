@@ -646,6 +646,11 @@ EMAILS = {
     # ---------------- Batch 35 (16 Dec 2026) ----------------
     'Sohaib Khan': ("Hazen.ai's Series A",
         "Hi Sohaib,\n\nCongrats on the Series A led by IMPACT46.\n\nTransport officials and smart-city teams buy from people they trust, and they read LinkedIn. Your path from computer science professor to CEO, plus what Hazen.ai's cameras show about road safety, would reach them before a tender.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?"),
+    # ---------------- Batch 36 (17 Dec 2026) ----------------
+    'Lokesh Kabdal': ("VyomIC's new round",
+        'Hi Lokesh,\n\nCongrats on the new round led by Rainmatter.\n\nDefence and telecom buyers need to trust a startup building navigation satellites. Your path from Avishkar Hyperloop to VyomIC, and plain posts on why India needs its own positioning system, would reach them and the engineers you want to hire.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
+    'Ayman El-Sawy': ("Bokra's next round",
+        'Hi Ayman,\n\nCongrats on the pre-Series A led by Sawari Ventures.\n\nPeople put their savings into platforms whose founders they trust. Plain posts from you on how Sharia-compliant, asset-backed investing works would build that trust in Egypt and in Nigeria as you expand.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
 }
 
 
