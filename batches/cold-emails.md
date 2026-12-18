@@ -5495,3 +5495,59 @@ Follow-up, 5 days later on the same thread:
 > Gliped | LinkedIn personal branding for founders
 > 
 > Not relevant? Reply "no" and I won't follow up.
+
+## Batch 37
+
+### Vidita Kochar, Jewelbox (India)
+**Subject:** Jewelbox's Series A
+
+> Hi Vidita,
+> 
+> Congrats on the Series A led by Physis Capital.
+> 
+> Shark Tank gave Jewelbox a moment. A steady LinkedIn voice from you on why lab-grown diamonds deserve trust would turn it into lasting reach with the hires, store partners and investors you need next.
+> 
+> We build founder brands on LinkedIn, from positioning to weekly posts.
+> 
+> Worth a 15-minute call next week?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.
+
+### Bill Driegert, Freight Company (US)
+**Subject:** Freight Company's seed
+
+> Hi Bill,
+> 
+> Congrats on the $20M seed led by Eclipse.
+> 
+> Shippers and carriers will only switch from brokers if they trust the case for direct booking. Posts from you, drawing on Coyote and Uber Freight, would make that case where both sides already read.
+> 
+> We build founder brands on LinkedIn, from positioning to weekly posts.
+> 
+> Worth a 15-minute call next week?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.
+
+### Landseer Enga, Revyl (US)
+**Subject:** Revyl's seed round
+
+> Hi Landseer,
+> 
+> Congrats on Revyl's new seed round with Felicis and General Catalyst.
+> 
+> Engineering leaders are still working out how to trust AI agents in production. Posts from you on what building DragonCrawl at Uber taught you would reach them before they shortlist tools.
+> 
+> We build founder brands on LinkedIn, from positioning to weekly posts.
+> 
+> Worth a 15-minute call next week?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.

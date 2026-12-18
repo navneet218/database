@@ -651,6 +651,13 @@ EMAILS = {
         'Hi Lokesh,\n\nCongrats on the new round led by Rainmatter.\n\nDefence and telecom buyers need to trust a startup building navigation satellites. Your path from Avishkar Hyperloop to VyomIC, and plain posts on why India needs its own positioning system, would reach them and the engineers you want to hire.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
     'Ayman El-Sawy': ("Bokra's next round",
         'Hi Ayman,\n\nCongrats on the pre-Series A led by Sawari Ventures.\n\nPeople put their savings into platforms whose founders they trust. Plain posts from you on how Sharia-compliant, asset-backed investing works would build that trust in Egypt and in Nigeria as you expand.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
+    # ---------------- Batch 37 (18 Dec 2026) ----------------
+    'Vidita Kochar': ("Jewelbox's Series A",
+        'Hi Vidita,\n\nCongrats on the Series A led by Physis Capital.\n\nShark Tank gave Jewelbox a moment. A steady LinkedIn voice from you on why lab-grown diamonds deserve trust would turn it into lasting reach with the hires, store partners and investors you need next.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
+    'Bill Driegert': ("Freight Company's seed",
+        'Hi Bill,\n\nCongrats on the $20M seed led by Eclipse.\n\nShippers and carriers will only switch from brokers if they trust the case for direct booking. Posts from you, drawing on Coyote and Uber Freight, would make that case where both sides already read.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
+    'Landseer Enga': ("Revyl's seed round",
+        "Hi Landseer,\n\nCongrats on Revyl's new seed round with Felicis and General Catalyst.\n\nEngineering leaders are still working out how to trust AI agents in production. Posts from you on what building DragonCrawl at Uber taught you would reach them before they shortlist tools.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?"),
 }
 
 
