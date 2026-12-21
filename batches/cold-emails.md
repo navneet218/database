@@ -5551,3 +5551,59 @@ Follow-up, 5 days later on the same thread:
 > Gliped | LinkedIn personal branding for founders
 > 
 > Not relevant? Reply "no" and I won't follow up.
+
+## Batch 38
+
+### Ashvini Jakhar, Prozo (India)
+**Subject:** Prozo's Series C
+
+> Hi Ashvini,
+> 
+> Congrats on the Rs 330 crore Series C led by L Catterton.
+> 
+> D2C founders and ops heads pick fulfilment partners they trust, and they are on LinkedIn every day. Your path from navy doctor to McKinsey to a profitable Prozo is a story they would follow.
+> 
+> We build founder brands on LinkedIn, from positioning to weekly posts.
+> 
+> Worth a 15-minute call next week?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.
+
+### Majeed Albabtain, Mnzil (MENA)
+**Subject:** Mnzil's Series B
+
+> Hi Majeed,
+> 
+> Congrats on the $61.4M Series B led by BECO Capital.
+> 
+> Saudi employers choose housing partners they trust, and most of this round came from abroad. Posts from you on how worker housing is changing in the Kingdom would reach both employers and investors.
+> 
+> We build founder brands on LinkedIn, from positioning to weekly posts.
+> 
+> Worth a 15-minute call next week?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.
+
+### Alfredo Saenger, Electrogenos (MENA)
+**Subject:** Electrogenos in Abu Dhabi
+
+> Hi Alfredo,
+> 
+> Congrats on the $7.3M seed and the new Abu Dhabi factory.
+> 
+> Industrial buyers in the Gulf are cautious about hydrogen after a hard year. Plain posts from you on how cheaper electrolysers change the maths would reach them before the factory starts shipping.
+> 
+> We build founder brands on LinkedIn, from positioning to weekly posts.
+> 
+> Worth a 15-minute call next week?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.

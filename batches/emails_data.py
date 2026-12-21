@@ -658,6 +658,13 @@ EMAILS = {
         'Hi Bill,\n\nCongrats on the $20M seed led by Eclipse.\n\nShippers and carriers will only switch from brokers if they trust the case for direct booking. Posts from you, drawing on Coyote and Uber Freight, would make that case where both sides already read.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
     'Landseer Enga': ("Revyl's seed round",
         "Hi Landseer,\n\nCongrats on Revyl's new seed round with Felicis and General Catalyst.\n\nEngineering leaders are still working out how to trust AI agents in production. Posts from you on what building DragonCrawl at Uber taught you would reach them before they shortlist tools.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?"),
+    # ---------------- Batch 38 (21 Dec 2026) ----------------
+    'Ashvini Jakhar': ("Prozo's Series C",
+        'Hi Ashvini,\n\nCongrats on the Rs 330 crore Series C led by L Catterton.\n\nD2C founders and ops heads pick fulfilment partners they trust, and they are on LinkedIn every day. Your path from navy doctor to McKinsey to a profitable Prozo is a story they would follow.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
+    'Majeed Albabtain': ("Mnzil's Series B",
+        'Hi Majeed,\n\nCongrats on the $61.4M Series B led by BECO Capital.\n\nSaudi employers choose housing partners they trust, and most of this round came from abroad. Posts from you on how worker housing is changing in the Kingdom would reach both employers and investors.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
+    'Alfredo Saenger': ('Electrogenos in Abu Dhabi',
+        'Hi Alfredo,\n\nCongrats on the $7.3M seed and the new Abu Dhabi factory.\n\nIndustrial buyers in the Gulf are cautious about hydrogen after a hard year. Plain posts from you on how cheaper electrolysers change the maths would reach them before the factory starts shipping.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
 }
 
 
