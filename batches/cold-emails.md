@@ -5607,3 +5607,41 @@ Follow-up, 5 days later on the same thread:
 > Gliped | LinkedIn personal branding for founders
 > 
 > Not relevant? Reply "no" and I won't follow up.
+
+## Batch 39
+
+### Shivam Chandak, WealthQ (India)
+**Subject:** WealthQ's seed round
+
+> Hi Shivam,
+> 
+> Congrats on the seed round led by Chiratae Ventures.
+> 
+> People only trust a new finance app once they trust the people behind it. Posts from you on how families really manage money would build that trust with early users and the hires you need.
+> 
+> We build founder brands on LinkedIn, from positioning to weekly posts.
+> 
+> Want the 3-point teardown instead?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.
+
+### Benoit Scherrer, Quantivly (US)
+**Subject:** Quantivly's Series A
+
+> Hi Benoit,
+> 
+> Congrats on Quantivly's Series A.
+> 
+> Radiology leaders are under pressure on capacity and staffing. Posts from you on what operations data reveals in their departments would reach them before your sales team does.
+> 
+> We build founder brands on LinkedIn, from positioning to weekly posts.
+> 
+> Worth a 15-minute call next week?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.

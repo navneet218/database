@@ -665,6 +665,11 @@ EMAILS = {
         'Hi Majeed,\n\nCongrats on the $61.4M Series B led by BECO Capital.\n\nSaudi employers choose housing partners they trust, and most of this round came from abroad. Posts from you on how worker housing is changing in the Kingdom would reach both employers and investors.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
     'Alfredo Saenger': ('Electrogenos in Abu Dhabi',
         'Hi Alfredo,\n\nCongrats on the $7.3M seed and the new Abu Dhabi factory.\n\nIndustrial buyers in the Gulf are cautious about hydrogen after a hard year. Plain posts from you on how cheaper electrolysers change the maths would reach them before the factory starts shipping.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
+    # ---------------- Batch 39 (22 Dec 2026) ----------------
+    'Shivam Chandak': ("WealthQ's seed round",
+        'Hi Shivam,\n\nCongrats on the seed round led by Chiratae Ventures.\n\nPeople only trust a new finance app once they trust the people behind it. Posts from you on how families really manage money would build that trust with early users and the hires you need.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWant the 3-point teardown instead?'),
+    'Benoit Scherrer': ("Quantivly's Series A",
+        "Hi Benoit,\n\nCongrats on Quantivly's Series A.\n\nRadiology leaders are under pressure on capacity and staffing. Posts from you on what operations data reveals in their departments would reach them before your sales team does.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?"),
 }
 
 
