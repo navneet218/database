@@ -670,6 +670,11 @@ EMAILS = {
         'Hi Shivam,\n\nCongrats on the seed round led by Chiratae Ventures.\n\nPeople only trust a new finance app once they trust the people behind it. Posts from you on how families really manage money would build that trust with early users and the hires you need.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWant the 3-point teardown instead?'),
     'Benoit Scherrer': ("Quantivly's Series A",
         "Hi Benoit,\n\nCongrats on Quantivly's Series A.\n\nRadiology leaders are under pressure on capacity and staffing. Posts from you on what operations data reveals in their departments would reach them before your sales team does.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?"),
+    # ---------------- Batch 40 (23 Dec 2026) ----------------
+    'Abdulmajeed Alaskar': ("Moneymoon's Series A",
+        'Hi Abdulmajeed,\n\nCongrats on the SAR 23 million Series A led by SIB Capital.\n\nP2P lending works only when borrowers and investors both trust the platform. Plain posts from you, drawing on your years at SME Bank and NEOM, would build that trust before they ever open the app.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
+    'Zeid Husban': ("SPICE's pre-seed round",
+        "Hi Zeid,\n\nCongrats on SPICE's pre-seed round with Sukna Ventures and 500 Global.\n\nRestaurant owners will want to understand dining credit before they sign. Plain posts from you on how it works would reach them and diners across the Gulf.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?"),
 }
 
 

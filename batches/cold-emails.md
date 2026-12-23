@@ -5645,3 +5645,41 @@ Follow-up, 5 days later on the same thread:
 > Gliped | LinkedIn personal branding for founders
 > 
 > Not relevant? Reply "no" and I won't follow up.
+
+## Batch 40
+
+### Abdulmajeed Alaskar, Moneymoon (MENA)
+**Subject:** Moneymoon's Series A
+
+> Hi Abdulmajeed,
+> 
+> Congrats on the SAR 23 million Series A led by SIB Capital.
+> 
+> P2P lending works only when borrowers and investors both trust the platform. Plain posts from you, drawing on your years at SME Bank and NEOM, would build that trust before they ever open the app.
+> 
+> We build founder brands on LinkedIn, from positioning to weekly posts.
+> 
+> Worth a 15-minute call next week?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.
+
+### Zeid Husban, SPICE (MENA)
+**Subject:** SPICE's pre-seed round
+
+> Hi Zeid,
+> 
+> Congrats on SPICE's pre-seed round with Sukna Ventures and 500 Global.
+> 
+> Restaurant owners will want to understand dining credit before they sign. Plain posts from you on how it works would reach them and diners across the Gulf.
+> 
+> We build founder brands on LinkedIn, from positioning to weekly posts.
+> 
+> Worth a 15-minute call next week?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.
