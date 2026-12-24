@@ -5683,3 +5683,41 @@ Follow-up, 5 days later on the same thread:
 > Gliped | LinkedIn personal branding for founders
 > 
 > Not relevant? Reply "no" and I won't follow up.
+
+## Batch 41
+
+### Anand Nagaraj, CredibleX (MENA)
+**Subject:** CredibleX and Citi
+
+> Hi Anand,
+> 
+> Congrats on closing the Series A, with Citi joining Mubadala and Further Ventures.
+> 
+> Your nine years at Citi and seven building Invoice Bazaar are a story SME owners and partner platforms would want to hear. From what I could find, it reaches them mostly through press releases.
+> 
+> We build founder brands on LinkedIn, from positioning to weekly posts.
+> 
+> Worth a 15-minute call next week?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.
+
+### Muhammad Khalid, AIREV (MENA)
+**Subject:** AIREV and B Capital
+
+> Hi Muhammad,
+> 
+> Congrats on B Capital backing AIREV, its first UAE investment.
+> 
+> Enterprise buyers want to know who is behind an AI platform before they commit. Plain posts from you on how you built AIREV would reach them and the engineers you want to hire.
+> 
+> We build founder brands on LinkedIn, from positioning to weekly posts.
+> 
+> Worth a 15-minute call next week?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.

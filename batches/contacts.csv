@@ -300,3 +300,5 @@ Shivam Chandak,,NO_MATCH,Prospeo enrich_person,
 Benoit Scherrer,,NO_MATCH,Prospeo enrich_person,
 Abdulmajeed Alaskar,abdulmajeed@moneymoon.sa,VERIFIED,Prospeo enrich_person,Prospeo match on name and company (SMTP verified)
 Zeid Husban,,NO_MATCH,Prospeo enrich_person,
+Anand Nagaraj,anand@crediblex.io,VERIFIED,Prospeo enrich_person,"Prospeo match on LinkedIn URL, name and company (SMTP verified)"
+Muhammad Khalid,,NO_MATCH,Prospeo enrich_person (tried AIREV and OnDemand),

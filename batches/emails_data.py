@@ -675,6 +675,11 @@ EMAILS = {
         'Hi Abdulmajeed,\n\nCongrats on the SAR 23 million Series A led by SIB Capital.\n\nP2P lending works only when borrowers and investors both trust the platform. Plain posts from you, drawing on your years at SME Bank and NEOM, would build that trust before they ever open the app.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
     'Zeid Husban': ("SPICE's pre-seed round",
         "Hi Zeid,\n\nCongrats on SPICE's pre-seed round with Sukna Ventures and 500 Global.\n\nRestaurant owners will want to understand dining credit before they sign. Plain posts from you on how it works would reach them and diners across the Gulf.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?"),
+    # ---------------- Batch 41 (24 Dec 2026) ----------------
+    'Anand Nagaraj': ('CredibleX and Citi',
+        'Hi Anand,\n\nCongrats on closing the Series A, with Citi joining Mubadala and Further Ventures.\n\nYour nine years at Citi and seven building Invoice Bazaar are a story SME owners and partner platforms would want to hear. From what I could find, it reaches them mostly through press releases.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
+    'Muhammad Khalid': ('AIREV and B Capital',
+        'Hi Muhammad,\n\nCongrats on B Capital backing AIREV, its first UAE investment.\n\nEnterprise buyers want to know who is behind an AI platform before they commit. Plain posts from you on how you built AIREV would reach them and the engineers you want to hire.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
 }
 
 
