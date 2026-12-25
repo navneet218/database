@@ -5721,3 +5721,41 @@ Follow-up, 5 days later on the same thread:
 > Gliped | LinkedIn personal branding for founders
 > 
 > Not relevant? Reply "no" and I won't follow up.
+
+## Batch 42
+
+### Jacques Marco, Axis (MENA)
+**Subject:** Axis after the Series A
+
+> Hi Jacques,
+> 
+> Congrats on the $34.5 million Series A led by the EBRD.
+> 
+> You already write and give interviews on Egypt's wallet market. Turning that into a steady LinkedIn presence would put it in front of partners, regulators and the people you want to hire.
+> 
+> We build founder brands on LinkedIn, from positioning to weekly posts.
+> 
+> Worth a 15-minute call next week?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.
+
+### Rahul Iyer, Spectral Labs (US)
+**Subject:** Spectral Labs out of stealth
+
+> Hi Rahul,
+> 
+> Congrats on bringing Spectral Labs out of stealth, with Khosla Ventures leading the Series A.
+> 
+> After years in stealth, most engineers are meeting Spectral Labs for the first time. Plain posts from you on why CAD is ready for agents would reach them and the engineers you want to hire.
+> 
+> We build founder brands on LinkedIn, from positioning to weekly posts.
+> 
+> Worth a 15-minute call next week?
+> 
+> Prabal
+> Gliped | LinkedIn personal branding for founders
+> 
+> Not relevant? Reply "no" and I won't follow up.

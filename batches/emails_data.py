@@ -680,6 +680,11 @@ EMAILS = {
         'Hi Anand,\n\nCongrats on closing the Series A, with Citi joining Mubadala and Further Ventures.\n\nYour nine years at Citi and seven building Invoice Bazaar are a story SME owners and partner platforms would want to hear. From what I could find, it reaches them mostly through press releases.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
     'Muhammad Khalid': ('AIREV and B Capital',
         'Hi Muhammad,\n\nCongrats on B Capital backing AIREV, its first UAE investment.\n\nEnterprise buyers want to know who is behind an AI platform before they commit. Plain posts from you on how you built AIREV would reach them and the engineers you want to hire.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
+    # ---------------- Batch 42 (25 Dec 2026) ----------------
+    'Jacques Marco': ('Axis after the Series A',
+        "Hi Jacques,\n\nCongrats on the $34.5 million Series A led by the EBRD.\n\nYou already write and give interviews on Egypt's wallet market. Turning that into a steady LinkedIn presence would put it in front of partners, regulators and the people you want to hire.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?"),
+    'Rahul Iyer': ('Spectral Labs out of stealth',
+        'Hi Rahul,\n\nCongrats on bringing Spectral Labs out of stealth, with Khosla Ventures leading the Series A.\n\nAfter years in stealth, most engineers are meeting Spectral Labs for the first time. Plain posts from you on why CAD is ready for agents would reach them and the engineers you want to hire.\n\nWe build founder brands on LinkedIn, from positioning to weekly posts.\n\nWorth a 15-minute call next week?'),
 }
 
 

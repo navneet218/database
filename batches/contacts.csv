@@ -302,3 +302,5 @@ Abdulmajeed Alaskar,abdulmajeed@moneymoon.sa,VERIFIED,Prospeo enrich_person,Pros
 Zeid Husban,,NO_MATCH,Prospeo enrich_person,
 Anand Nagaraj,anand@crediblex.io,VERIFIED,Prospeo enrich_person,"Prospeo match on LinkedIn URL, name and company (SMTP verified)"
 Muhammad Khalid,,NO_MATCH,Prospeo enrich_person (tried AIREV and OnDemand),
+Jacques Marco,,NO_MATCH,Prospeo enrich_person (tried Axis and Axis Pay),
+Rahul Iyer,,NO_MATCH,Prospeo enrich_person (tried company name and spectrallabs.ai),
